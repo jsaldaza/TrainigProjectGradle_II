@@ -1,0 +1,31 @@
+plugins {
+    id "java"
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+
+
+dependencies {
+
+    testImplementation(libs.serenity.core)
+    testImplementation(libs.serenity.screenplay)
+    testImplementation(libs.serenity.screenplay.webdriver)
+    testImplementation(libs.serenity.cucumber)
+    testImplementation(libs.webdrivermanager)
+
+    testImplementation(libs.cucumber.java)
+    testImplementation(libs.cucumber.junit)
+    testImplementation(libs.logback.classic)
+
+
+
+}

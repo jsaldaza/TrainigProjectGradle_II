@@ -1,0 +1,114 @@
+############################################
+# Gradle
+############################################
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+############################################
+# Java
+############################################
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+############################################
+# Test / Report outputs
+############################################
+target/
+out/
+**/build/
+**/out/
+
+############################################
+# Serenity / Cucumber / Allure
+############################################
+serenity.conf.local
+serenity.properties.local
+target/site/
+target/serenity/
+target/allure-results/
+target/allure-report/
+allure-results/
+allure-report/
+
+############################################
+# Logs
+############################################
+*.log
+
+############################################
+# IntelliJ IDEA
+############################################
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+
+############################################
+# VS Code
+############################################
+.vscode/
+
+############################################
+# Eclipse
+############################################
+.project
+.classpath
+.factorypath
+.settings/
+.springBeans
+.sts4-cache/
+
+############################################
+# NetBeans
+############################################
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+############################################
+# OS
+############################################
+.DS_Store
+Thumbs.db
+desktop.ini
+
+############################################
+# Environment / Secrets
+############################################
+.env
+.env.*
+*.pem
+*.key
+
+############################################
+# Selenium / WebDriver
+############################################
+drivers/
+webdriver/
+chromedriver*
+geckodriver*
+msedgedriver*
+
+############################################
+# Node (por si el proyecto crece)
+############################################
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+############################################
+# Git
+############################################
+.git/
