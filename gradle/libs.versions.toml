@@ -1,23 +1,32 @@
 [versions]
-selenium = "4.38.0"
-cucumber = "7.33.0"
-junit = "6.0.2"
-allure = "2.32.0"
 serenity = "3.9.8"
+cucumber = "7.33.0"
 webdrivermanager = "6.3.3"
+allure = "2.32.0"
 logback = "1.5.25"
 
 
-
 [libraries]
-webdrivermanager = { group = "io.github.bonigarcia", name = "webdrivermanager", version.ref = "webdrivermanager" }
-
-logback-classic = { group = "ch.qos.logback", name = "logback-classic", version.ref = "logback" }
-
+# -------------------------
+# BDD - Cucumber
+# -------------------------
 cucumber-java = { group = "io.cucumber", name = "cucumber-java", version.ref = "cucumber" }
 cucumber-junit = { group = "io.cucumber", name = "cucumber-junit", version.ref = "cucumber" }
 
+# -------------------------
+# Serenity BDD
+# -------------------------
 serenity-core = { group = "net.serenity-bdd", name = "serenity-core", version.ref = "serenity" }
 serenity-screenplay = { group = "net.serenity-bdd", name = "serenity-screenplay", version.ref = "serenity" }
 serenity-screenplay-webdriver = { group = "net.serenity-bdd", name = "serenity-screenplay-webdriver", version.ref = "serenity" }
 serenity-cucumber = { group = "net.serenity-bdd", name = "serenity-cucumber", version.ref = "serenity" }
+
+# -------------------------
+# WebDriver management
+# -------------------------
+webdrivermanager = { group = "io.github.bonigarcia", name = "webdrivermanager", version.ref = "webdrivermanager" }
+
+# -------------------------
+# Logging
+# -------------------------
+logback-classic = { group = "ch.qos.logback", name = "logback-classic", version.ref = "logback" }

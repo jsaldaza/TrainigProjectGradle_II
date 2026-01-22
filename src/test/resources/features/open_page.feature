@@ -1,5 +1,5 @@
-Feature: Open a web page
+Feature: Open home page
 
-  Scenario: Open a web page
-    Given Juan opens the page "https://the-internet.herokuapp.com/"
-    Then the page title should be displayed
+  Scenario: Open the home page
+    Given the user opens the home page
+    Then the page title should contain "Welcome"

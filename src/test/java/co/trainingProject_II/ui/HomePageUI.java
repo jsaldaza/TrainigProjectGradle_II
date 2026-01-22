@@ -1,10 +1,18 @@
 package co.trainingProject_II.ui;
 
+import net.serenitybdd.core.pages.PageObject;
 import net.serenitybdd.screenplay.targets.Target;
+import net.thucydides.core.annotations.DefaultUrl;
 
-public class HomePageUI {
+@DefaultUrl("https://the-internet.herokuapp.com/")
+public class HomePageUI extends PageObject {
 
     public static final Target PAGE_TITLE =
-            Target.the("page main title")
-                    .locatedBy("//h1");
+            Target.the("home page title")
+                    .locatedBy("#content h1");
+
+    public static final Target AB_TESTING_LINK =
+            Target.the("A/B Testing link")
+                    .locatedBy("css:a[href='/abtest']");
+
 }
