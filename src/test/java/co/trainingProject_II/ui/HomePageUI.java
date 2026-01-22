@@ -14,5 +14,8 @@ public class HomePageUI extends PageObject {
     public static final Target AB_TESTING_LINK =
             Target.the("A/B Testing link")
                     .locatedBy("css:a[href='/abtest']");
+    public static final Target ADD_REMOVE_ELEMENTS_LINK =
+            Target.the("Add/Remove Elements link")
+                    .locatedBy("css:a[href='/add_remove_elements/']");
 
 }
